@@ -172,7 +172,7 @@ h1,
 
 /* ===== Table ===== */
 .table-panel {
-  overflow: hidden;
+  overflow-x: auto;
   border-top: 4px solid var(--maroon);
 }
 .table {
@@ -193,6 +193,16 @@ h1,
 }
 .table tbody tr:nth-child(even) {
   background: #fcf8f8;
+}
+.table td[data-label="Actions"] {
+  white-space: nowrap;
+}
+@media (min-width: 768px) {
+  .table thead th,
+  .table tbody td {
+    padding: 0.6rem 0.5rem;
+    font-size: 0.88rem;
+  }
 }
 
 /* ===== Badges ===== */
@@ -267,6 +277,10 @@ h1,
     font-weight: 600;
     color: var(--maroon);
     text-align: left;
+  }
+    .responsive-table td[data-label="Actions"] {
+    align-items: center;
+    padding-top: 0.6rem;
   }
 }
 @media (max-width: 575.98px) {
